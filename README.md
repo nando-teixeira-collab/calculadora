@@ -15,7 +15,7 @@ Uma calculadora simples em Python com as operacoes basicas.
 python calculadora.py
 ```
 
-## Examplo
+## Exemplo
 
 ```
 Escolha a operacao: +
